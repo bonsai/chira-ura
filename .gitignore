@@ -18,3 +18,7 @@ gui/win/*/*.csproj.user
 target/
 **/target/
 Cargo.lock
+
+# auto-added by cleanup 2026-12-20
+dev/apply-log.jsonl
+dev/chira_shot.png
